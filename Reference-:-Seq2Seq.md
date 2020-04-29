@@ -16,7 +16,7 @@ Learning Phrase Representation using RNN Encoder-Decoder for statistical machine
 https://arxiv.org/pdf/1406.1078.pdf
 
 
-Reference book : 
+**Reference book** 
 https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notes-10-15-2018.pdf
 
 
